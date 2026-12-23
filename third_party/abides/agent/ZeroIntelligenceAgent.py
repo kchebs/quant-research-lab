@@ -74,9 +74,9 @@ class ZeroIntelligenceAgent(TradingAgent):
 
         # Start with surplus as private valuation of shares held.
         if H > 0:
-            surplus = sum([self.theta[x + self.q_max - 1] for x in range(1, H)]) #removed +1 - kevin
+            surplus = sum([self.theta[x + self.q_max - 1] for x in range(1, H)]) #removed +1
         elif H < 0:
-            surplus = -sum([self.theta[x + self.q_max - 1] for x in range(H, 1)]) #removed +1 - kevin
+            surplus = -sum([self.theta[x + self.q_max - 1] for x in range(H, 1)]) #removed +1
         else:
             surplus = 0
 
